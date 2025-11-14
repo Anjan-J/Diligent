@@ -1,0 +1,151 @@
+customer_id,first_name,last_name,email,phone,signup_date,loyalty_tier,city,state,country,postal_code
+1,Customer1,Davis,customer1.davis1@example.com,+1-555-0001,2020-04-24,Gold,New York,NY,USA,10001
+2,Customer2,Johnson,customer2.johnson2@example.com,+1-555-0002,2020-08-16,Bronze,Chicago,IL,USA,60601
+3,Customer3,Davis,customer3.davis3@example.com,+1-555-0003,2022-01-28,Bronze,Manchester,ENG,UK,M1
+4,Customer4,Jones,customer4.jones4@example.com,+1-555-0004,2021-03-08,Bronze,New York,NY,USA,10001
+5,Customer5,Smith,customer5.smith5@example.com,+1-555-0005,2020-08-11,Bronze,Houston,TX,USA,77001
+6,Customer6,Jones,customer6.jones6@example.com,+1-555-0006,2020-07-22,Platinum,Manchester,ENG,UK,M1
+7,Customer7,Johnson,customer7.johnson7@example.com,+1-555-0007,2021-04-04,Gold,Berlin,BE,Germany,10115
+8,Customer8,Garcia,customer8.garcia8@example.com,+1-555-0008,2022-06-09,Silver,New York,NY,USA,10001
+9,Customer9,Davis,customer9.davis9@example.com,+1-555-0009,2021-03-08,Gold,Toronto,ON,Canada,M5H
+10,Customer10,Johnson,customer10.johnson10@example.com,+1-555-0010,2020-08-08,Bronze,Toronto,ON,Canada,M5H
+11,Customer11,Smith,customer11.smith11@example.com,+1-555-0011,2021-01-24,Gold,Los Angeles,CA,USA,90001
+12,Customer12,Garcia,customer12.garcia12@example.com,+1-555-0012,2020-12-18,Gold,Berlin,BE,Germany,10115
+13,Customer13,Garcia,customer13.garcia13@example.com,+1-555-0013,2020-02-14,Bronze,London,ENG,UK,EC1A
+14,Customer14,Brown,customer14.brown14@example.com,+1-555-0014,2020-03-21,Gold,Manchester,ENG,UK,M1
+15,Customer15,Garcia,customer15.garcia15@example.com,+1-555-0015,2021-10-05,Gold,Berlin,BE,Germany,10115
+16,Customer16,Jones,customer16.jones16@example.com,+1-555-0016,2020-07-15,Bronze,Los Angeles,CA,USA,90001
+17,Customer17,Davis,customer17.davis17@example.com,+1-555-0017,2020-08-21,Bronze,Phoenix,AZ,USA,85001
+18,Customer18,Garcia,customer18.garcia18@example.com,+1-555-0018,2020-08-26,Platinum,Los Angeles,CA,USA,90001
+19,Customer19,Williams,customer19.williams19@example.com,+1-555-0019,2021-04-09,Silver,Toronto,ON,Canada,M5H
+20,Customer20,Williams,customer20.williams20@example.com,+1-555-0020,2020-12-29,Gold,Houston,TX,USA,77001
+21,Customer21,Davis,customer21.davis21@example.com,+1-555-0021,2022-08-17,Silver,Los Angeles,CA,USA,90001
+22,Customer22,Jones,customer22.jones22@example.com,+1-555-0022,2022-01-16,Silver,Houston,TX,USA,77001
+23,Customer23,Brown,customer23.brown23@example.com,+1-555-0023,2021-01-23,Silver,Phoenix,AZ,USA,85001
+24,Customer24,Davis,customer24.davis24@example.com,+1-555-0024,2020-11-28,Silver,New York,NY,USA,10001
+25,Customer25,Garcia,customer25.garcia25@example.com,+1-555-0025,2020-02-02,Platinum,Toronto,ON,Canada,M5H
+26,Customer26,Williams,customer26.williams26@example.com,+1-555-0026,2020-03-08,Gold,Houston,TX,USA,77001
+27,Customer27,Johnson,customer27.johnson27@example.com,+1-555-0027,2021-11-02,Platinum,London,ENG,UK,EC1A
+28,Customer28,Davis,customer28.davis28@example.com,+1-555-0028,2021-04-14,Gold,Chicago,IL,USA,60601
+29,Customer29,Johnson,customer29.johnson29@example.com,+1-555-0029,2020-09-09,Gold,Manchester,ENG,UK,M1
+30,Customer30,Davis,customer30.davis30@example.com,+1-555-0030,2021-08-21,Platinum,Vancouver,BC,Canada,V5K
+31,Customer31,Williams,customer31.williams31@example.com,+1-555-0031,2020-08-12,Platinum,Chicago,IL,USA,60601
+32,Customer32,Smith,customer32.smith32@example.com,+1-555-0032,2022-02-12,Bronze,New York,NY,USA,10001
+33,Customer33,Johnson,customer33.johnson33@example.com,+1-555-0033,2021-10-04,Platinum,Chicago,IL,USA,60601
+34,Customer34,Jones,customer34.jones34@example.com,+1-555-0034,2020-03-06,Platinum,Vancouver,BC,Canada,V5K
+35,Customer35,Jones,customer35.jones35@example.com,+1-555-0035,2021-04-24,Gold,Manchester,ENG,UK,M1
+36,Customer36,Jones,customer36.jones36@example.com,+1-555-0036,2022-05-31,Bronze,New York,NY,USA,10001
+37,Customer37,Davis,customer37.davis37@example.com,+1-555-0037,2022-06-25,Gold,Manchester,ENG,UK,M1
+38,Customer38,Garcia,customer38.garcia38@example.com,+1-555-0038,2021-10-18,Bronze,Toronto,ON,Canada,M5H
+39,Customer39,Williams,customer39.williams39@example.com,+1-555-0039,2021-03-21,Platinum,Chicago,IL,USA,60601
+40,Customer40,Smith,customer40.smith40@example.com,+1-555-0040,2022-09-03,Silver,Phoenix,AZ,USA,85001
+41,Customer41,Jones,customer41.jones41@example.com,+1-555-0041,2022-07-23,Gold,Los Angeles,CA,USA,90001
+42,Customer42,Garcia,customer42.garcia42@example.com,+1-555-0042,2021-10-16,Silver,Manchester,ENG,UK,M1
+43,Customer43,Johnson,customer43.johnson43@example.com,+1-555-0043,2021-01-17,Bronze,Chicago,IL,USA,60601
+44,Customer44,Jones,customer44.jones44@example.com,+1-555-0044,2020-11-27,Bronze,London,ENG,UK,EC1A
+45,Customer45,Smith,customer45.smith45@example.com,+1-555-0045,2022-08-09,Gold,Toronto,ON,Canada,M5H
+46,Customer46,Johnson,customer46.johnson46@example.com,+1-555-0046,2020-02-29,Bronze,Houston,TX,USA,77001
+47,Customer47,Smith,customer47.smith47@example.com,+1-555-0047,2022-01-19,Bronze,London,ENG,UK,EC1A
+48,Customer48,Garcia,customer48.garcia48@example.com,+1-555-0048,2021-06-29,Silver,Chicago,IL,USA,60601
+49,Customer49,Davis,customer49.davis49@example.com,+1-555-0049,2021-05-01,Silver,Manchester,ENG,UK,M1
+50,Customer50,Williams,customer50.williams50@example.com,+1-555-0050,2021-06-24,Platinum,Berlin,BE,Germany,10115
+51,Customer51,Johnson,customer51.johnson51@example.com,+1-555-0051,2022-08-09,Silver,Manchester,ENG,UK,M1
+52,Customer52,Davis,customer52.davis52@example.com,+1-555-0052,2020-11-15,Gold,Vancouver,BC,Canada,V5K
+53,Customer53,Brown,customer53.brown53@example.com,+1-555-0053,2022-07-10,Platinum,Manchester,ENG,UK,M1
+54,Customer54,Smith,customer54.smith54@example.com,+1-555-0054,2020-09-10,Bronze,Houston,TX,USA,77001
+55,Customer55,Williams,customer55.williams55@example.com,+1-555-0055,2020-01-22,Silver,Berlin,BE,Germany,10115
+56,Customer56,Jones,customer56.jones56@example.com,+1-555-0056,2020-08-13,Bronze,New York,NY,USA,10001
+57,Customer57,Davis,customer57.davis57@example.com,+1-555-0057,2021-10-08,Silver,New York,NY,USA,10001
+58,Customer58,Smith,customer58.smith58@example.com,+1-555-0058,2022-07-16,Gold,New York,NY,USA,10001
+59,Customer59,Smith,customer59.smith59@example.com,+1-555-0059,2021-06-10,Gold,Houston,TX,USA,77001
+60,Customer60,Davis,customer60.davis60@example.com,+1-555-0060,2021-05-12,Silver,Houston,TX,USA,77001
+61,Customer61,Davis,customer61.davis61@example.com,+1-555-0061,2022-08-15,Platinum,Berlin,BE,Germany,10115
+62,Customer62,Johnson,customer62.johnson62@example.com,+1-555-0062,2022-03-14,Platinum,London,ENG,UK,EC1A
+63,Customer63,Johnson,customer63.johnson63@example.com,+1-555-0063,2020-04-06,Platinum,Los Angeles,CA,USA,90001
+64,Customer64,Williams,customer64.williams64@example.com,+1-555-0064,2021-03-09,Platinum,Vancouver,BC,Canada,V5K
+65,Customer65,Garcia,customer65.garcia65@example.com,+1-555-0065,2022-01-16,Bronze,New York,NY,USA,10001
+66,Customer66,Smith,customer66.smith66@example.com,+1-555-0066,2021-02-16,Bronze,Toronto,ON,Canada,M5H
+67,Customer67,Johnson,customer67.johnson67@example.com,+1-555-0067,2020-07-15,Platinum,Houston,TX,USA,77001
+68,Customer68,Johnson,customer68.johnson68@example.com,+1-555-0068,2021-03-08,Gold,Chicago,IL,USA,60601
+69,Customer69,Brown,customer69.brown69@example.com,+1-555-0069,2020-09-12,Platinum,Los Angeles,CA,USA,90001
+70,Customer70,Garcia,customer70.garcia70@example.com,+1-555-0070,2022-06-01,Bronze,Manchester,ENG,UK,M1
+71,Customer71,Smith,customer71.smith71@example.com,+1-555-0071,2021-10-29,Bronze,Manchester,ENG,UK,M1
+72,Customer72,Smith,customer72.smith72@example.com,+1-555-0072,2022-08-06,Silver,Houston,TX,USA,77001
+73,Customer73,Brown,customer73.brown73@example.com,+1-555-0073,2021-05-12,Silver,London,ENG,UK,EC1A
+74,Customer74,Garcia,customer74.garcia74@example.com,+1-555-0074,2021-02-14,Silver,New York,NY,USA,10001
+75,Customer75,Brown,customer75.brown75@example.com,+1-555-0075,2020-01-03,Gold,Vancouver,BC,Canada,V5K
+76,Customer76,Garcia,customer76.garcia76@example.com,+1-555-0076,2022-03-14,Gold,London,ENG,UK,EC1A
+77,Customer77,Brown,customer77.brown77@example.com,+1-555-0077,2021-12-14,Platinum,Manchester,ENG,UK,M1
+78,Customer78,Johnson,customer78.johnson78@example.com,+1-555-0078,2020-07-13,Silver,Phoenix,AZ,USA,85001
+79,Customer79,Smith,customer79.smith79@example.com,+1-555-0079,2021-08-16,Bronze,Manchester,ENG,UK,M1
+80,Customer80,Davis,customer80.davis80@example.com,+1-555-0080,2020-11-17,Bronze,New York,NY,USA,10001
+81,Customer81,Jones,customer81.jones81@example.com,+1-555-0081,2021-05-03,Silver,Manchester,ENG,UK,M1
+82,Customer82,Smith,customer82.smith82@example.com,+1-555-0082,2022-09-10,Bronze,Manchester,ENG,UK,M1
+83,Customer83,Garcia,customer83.garcia83@example.com,+1-555-0083,2020-07-09,Bronze,Los Angeles,CA,USA,90001
+84,Customer84,Davis,customer84.davis84@example.com,+1-555-0084,2022-06-01,Platinum,Houston,TX,USA,77001
+85,Customer85,Smith,customer85.smith85@example.com,+1-555-0085,2022-08-22,Silver,Berlin,BE,Germany,10115
+86,Customer86,Jones,customer86.jones86@example.com,+1-555-0086,2021-08-31,Bronze,New York,NY,USA,10001
+87,Customer87,Brown,customer87.brown87@example.com,+1-555-0087,2021-11-04,Gold,Berlin,BE,Germany,10115
+88,Customer88,Williams,customer88.williams88@example.com,+1-555-0088,2020-07-28,Silver,Toronto,ON,Canada,M5H
+89,Customer89,Williams,customer89.williams89@example.com,+1-555-0089,2021-02-09,Gold,Chicago,IL,USA,60601
+90,Customer90,Brown,customer90.brown90@example.com,+1-555-0090,2020-11-19,Bronze,Los Angeles,CA,USA,90001
+91,Customer91,Brown,customer91.brown91@example.com,+1-555-0091,2021-09-28,Bronze,Berlin,BE,Germany,10115
+92,Customer92,Smith,customer92.smith92@example.com,+1-555-0092,2021-07-04,Gold,Houston,TX,USA,77001
+93,Customer93,Johnson,customer93.johnson93@example.com,+1-555-0093,2022-08-13,Bronze,Toronto,ON,Canada,M5H
+94,Customer94,Johnson,customer94.johnson94@example.com,+1-555-0094,2021-01-13,Silver,Phoenix,AZ,USA,85001
+95,Customer95,Brown,customer95.brown95@example.com,+1-555-0095,2022-05-03,Gold,Manchester,ENG,UK,M1
+96,Customer96,Jones,customer96.jones96@example.com,+1-555-0096,2022-04-06,Bronze,Manchester,ENG,UK,M1
+97,Customer97,Davis,customer97.davis97@example.com,+1-555-0097,2022-04-16,Gold,Manchester,ENG,UK,M1
+98,Customer98,Davis,customer98.davis98@example.com,+1-555-0098,2020-04-16,Gold,Chicago,IL,USA,60601
+99,Customer99,Smith,customer99.smith99@example.com,+1-555-0099,2022-06-30,Silver,Los Angeles,CA,USA,90001
+100,Customer100,Williams,customer100.williams100@example.com,+1-555-0100,2020-10-15,Silver,Berlin,BE,Germany,10115
+101,Customer101,Davis,customer101.davis101@example.com,+1-555-0101,2020-12-17,Gold,Houston,TX,USA,77001
+102,Customer102,Jones,customer102.jones102@example.com,+1-555-0102,2021-05-15,Bronze,Phoenix,AZ,USA,85001
+103,Customer103,Smith,customer103.smith103@example.com,+1-555-0103,2021-10-11,Gold,Vancouver,BC,Canada,V5K
+104,Customer104,Smith,customer104.smith104@example.com,+1-555-0104,2020-01-04,Silver,Toronto,ON,Canada,M5H
+105,Customer105,Davis,customer105.davis105@example.com,+1-555-0105,2020-09-25,Platinum,Chicago,IL,USA,60601
+106,Customer106,Jones,customer106.jones106@example.com,+1-555-0106,2021-12-23,Bronze,Vancouver,BC,Canada,V5K
+107,Customer107,Smith,customer107.smith107@example.com,+1-555-0107,2020-03-18,Bronze,Chicago,IL,USA,60601
+108,Customer108,Garcia,customer108.garcia108@example.com,+1-555-0108,2021-01-13,Silver,Berlin,BE,Germany,10115
+109,Customer109,Brown,customer109.brown109@example.com,+1-555-0109,2020-05-10,Gold,New York,NY,USA,10001
+110,Customer110,Williams,customer110.williams110@example.com,+1-555-0110,2022-07-09,Gold,New York,NY,USA,10001
+111,Customer111,Johnson,customer111.johnson111@example.com,+1-555-0111,2021-11-29,Bronze,Houston,TX,USA,77001
+112,Customer112,Williams,customer112.williams112@example.com,+1-555-0112,2022-03-09,Platinum,Manchester,ENG,UK,M1
+113,Customer113,Jones,customer113.jones113@example.com,+1-555-0113,2022-02-06,Silver,Chicago,IL,USA,60601
+114,Customer114,Garcia,customer114.garcia114@example.com,+1-555-0114,2020-06-15,Platinum,Chicago,IL,USA,60601
+115,Customer115,Smith,customer115.smith115@example.com,+1-555-0115,2020-07-02,Platinum,Toronto,ON,Canada,M5H
+116,Customer116,Garcia,customer116.garcia116@example.com,+1-555-0116,2021-11-16,Gold,Houston,TX,USA,77001
+117,Customer117,Johnson,customer117.johnson117@example.com,+1-555-0117,2022-03-17,Platinum,Los Angeles,CA,USA,90001
+118,Customer118,Garcia,customer118.garcia118@example.com,+1-555-0118,2020-02-09,Silver,London,ENG,UK,EC1A
+119,Customer119,Johnson,customer119.johnson119@example.com,+1-555-0119,2022-04-16,Gold,London,ENG,UK,EC1A
+120,Customer120,Williams,customer120.williams120@example.com,+1-555-0120,2022-04-20,Silver,Houston,TX,USA,77001
+121,Customer121,Smith,customer121.smith121@example.com,+1-555-0121,2021-11-06,Platinum,Houston,TX,USA,77001
+122,Customer122,Williams,customer122.williams122@example.com,+1-555-0122,2020-10-12,Gold,Los Angeles,CA,USA,90001
+123,Customer123,Williams,customer123.williams123@example.com,+1-555-0123,2021-10-18,Platinum,Manchester,ENG,UK,M1
+124,Customer124,Davis,customer124.davis124@example.com,+1-555-0124,2022-05-13,Gold,Manchester,ENG,UK,M1
+125,Customer125,Smith,customer125.smith125@example.com,+1-555-0125,2020-04-28,Silver,Phoenix,AZ,USA,85001
+126,Customer126,Jones,customer126.jones126@example.com,+1-555-0126,2022-09-12,Bronze,Phoenix,AZ,USA,85001
+127,Customer127,Smith,customer127.smith127@example.com,+1-555-0127,2021-09-02,Gold,Vancouver,BC,Canada,V5K
+128,Customer128,Davis,customer128.davis128@example.com,+1-555-0128,2022-03-16,Platinum,Toronto,ON,Canada,M5H
+129,Customer129,Jones,customer129.jones129@example.com,+1-555-0129,2021-06-07,Platinum,Los Angeles,CA,USA,90001
+130,Customer130,Jones,customer130.jones130@example.com,+1-555-0130,2020-07-13,Bronze,Phoenix,AZ,USA,85001
+131,Customer131,Davis,customer131.davis131@example.com,+1-555-0131,2021-03-22,Silver,New York,NY,USA,10001
+132,Customer132,Williams,customer132.williams132@example.com,+1-555-0132,2021-03-17,Gold,Los Angeles,CA,USA,90001
+133,Customer133,Jones,customer133.jones133@example.com,+1-555-0133,2020-11-17,Gold,Los Angeles,CA,USA,90001
+134,Customer134,Jones,customer134.jones134@example.com,+1-555-0134,2020-11-12,Gold,Vancouver,BC,Canada,V5K
+135,Customer135,Brown,customer135.brown135@example.com,+1-555-0135,2021-12-14,Silver,Phoenix,AZ,USA,85001
+136,Customer136,Johnson,customer136.johnson136@example.com,+1-555-0136,2021-03-06,Silver,Vancouver,BC,Canada,V5K
+137,Customer137,Jones,customer137.jones137@example.com,+1-555-0137,2021-08-05,Platinum,Phoenix,AZ,USA,85001
+138,Customer138,Jones,customer138.jones138@example.com,+1-555-0138,2022-05-03,Gold,New York,NY,USA,10001
+139,Customer139,Williams,customer139.williams139@example.com,+1-555-0139,2020-08-03,Gold,Vancouver,BC,Canada,V5K
+140,Customer140,Brown,customer140.brown140@example.com,+1-555-0140,2021-03-28,Silver,London,ENG,UK,EC1A
+141,Customer141,Jones,customer141.jones141@example.com,+1-555-0141,2021-04-29,Bronze,Chicago,IL,USA,60601
+142,Customer142,Williams,customer142.williams142@example.com,+1-555-0142,2021-06-11,Gold,Berlin,BE,Germany,10115
+143,Customer143,Smith,customer143.smith143@example.com,+1-555-0143,2022-04-18,Gold,Houston,TX,USA,77001
+144,Customer144,Johnson,customer144.johnson144@example.com,+1-555-0144,2022-04-05,Silver,Houston,TX,USA,77001
+145,Customer145,Smith,customer145.smith145@example.com,+1-555-0145,2020-02-17,Platinum,Houston,TX,USA,77001
+146,Customer146,Jones,customer146.jones146@example.com,+1-555-0146,2022-05-20,Platinum,Los Angeles,CA,USA,90001
+147,Customer147,Brown,customer147.brown147@example.com,+1-555-0147,2022-06-26,Silver,Berlin,BE,Germany,10115
+148,Customer148,Davis,customer148.davis148@example.com,+1-555-0148,2021-12-14,Platinum,Vancouver,BC,Canada,V5K
+149,Customer149,Brown,customer149.brown149@example.com,+1-555-0149,2020-09-06,Bronze,Chicago,IL,USA,60601
+150,Customer150,Garcia,customer150.garcia150@example.com,+1-555-0150,2022-05-31,Platinum,Los Angeles,CA,USA,90001

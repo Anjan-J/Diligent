@@ -1,0 +1,201 @@
+order_id,customer_id,order_date,status,shipping_method,shipping_cost,order_total,currency,city,state,country
+1,1,2025-03-02T07:38:09,Delivered,Standard,24.69,393.26,EUR,New York,NY,USA
+2,30,2025-08-31T05:21:04,Processing,Expedited,19.45,4318.87,EUR,Vancouver,BC,Canada
+3,33,2025-03-01T10:34:55,Delivered,Overnight,13.71,3126.47,USD,Chicago,IL,USA
+4,81,2025-07-30T22:30:06,Processing,Standard,17.17,361.68,CAD,Manchester,ENG,UK
+5,143,2024-12-07T22:18:37,Delivered,Overnight,14.04,2856.76,USD,Houston,TX,USA
+6,143,2025-04-06T09:09:52,Processing,Expedited,14.35,1982.93,CAD,Houston,TX,USA
+7,108,2025-05-09T19:31:56,Shipped,Expedited,7.79,1772.86,USD,Berlin,BE,Germany
+8,135,2025-07-31T17:22:24,Shipped,Standard,9.88,783.92,EUR,Phoenix,AZ,USA
+9,75,2025-03-22T01:34:09,Processing,Expedited,18.68,216.58,USD,Vancouver,BC,Canada
+10,20,2025-10-15T10:41:41,Shipped,Expedited,14.33,478.78,CAD,Houston,TX,USA
+11,103,2025-06-06T02:55:55,Processing,Expedited,18.65,2108.56,USD,Vancouver,BC,Canada
+12,20,2025-01-22T10:22:07,Returned,Overnight,12.35,2164.4,EUR,Houston,TX,USA
+13,20,2025-07-22T23:58:27,Delivered,Standard,15.38,2046.7,EUR,Houston,TX,USA
+14,45,2024-11-29T20:04:41,Processing,Expedited,24.77,2984.51,EUR,Toronto,ON,Canada
+15,80,2025-07-27T10:07:13,Delivered,Expedited,3.22,1515.22,USD,New York,NY,USA
+16,88,2025-09-08T04:20:26,Shipped,Standard,25.0,139.87,USD,Toronto,ON,Canada
+17,34,2025-07-04T13:59:15,Shipped,Standard,4.52,1456.16,EUR,Vancouver,BC,Canada
+18,62,2025-03-14T19:41:49,Returned,Expedited,22.6,3072.56,USD,London,ENG,UK
+19,142,2025-11-12T11:29:39,Processing,Overnight,21.28,766.34,USD,Berlin,BE,Germany
+20,57,2025-09-27T19:28:23,Shipped,Expedited,23.26,455.71,CAD,New York,NY,USA
+21,8,2025-03-18T09:36:19,Returned,Overnight,16.25,3224.45,USD,New York,NY,USA
+22,56,2025-10-04T21:40:02,Processing,Overnight,15.22,983.08,CAD,New York,NY,USA
+23,118,2024-12-09T00:39:08,Processing,Expedited,14.92,2284.61,USD,London,ENG,UK
+24,65,2025-08-31T20:44:33,Processing,Standard,8.62,4568.04,USD,New York,NY,USA
+25,102,2025-09-27T07:22:57,Delivered,Expedited,0.92,1799.84,USD,Phoenix,AZ,USA
+26,48,2025-05-26T08:11:47,Delivered,Expedited,23.11,805.72,EUR,Chicago,IL,USA
+27,110,2025-01-18T08:29:20,Delivered,Expedited,11.18,2984.08,USD,New York,NY,USA
+28,146,2024-11-27T05:06:01,Delivered,Overnight,11.25,2147.11,USD,Los Angeles,CA,USA
+29,100,2025-11-04T10:04:49,Delivered,Expedited,19.37,2010.66,CAD,Berlin,BE,Germany
+30,89,2025-08-17T04:38:38,Processing,Overnight,7.26,249.34,USD,Chicago,IL,USA
+31,7,2025-04-03T19:02:47,Delivered,Expedited,11.69,626.52,EUR,Berlin,BE,Germany
+32,82,2025-07-22T02:16:36,Processing,Expedited,17.0,774.46,USD,Manchester,ENG,UK
+33,43,2025-01-16T12:53:19,Shipped,Overnight,5.64,1650.85,EUR,Chicago,IL,USA
+34,87,2025-10-07T20:11:45,Delivered,Standard,20.63,994.94,USD,Berlin,BE,Germany
+35,128,2025-10-25T21:17:55,Delivered,Expedited,16.05,2846.81,USD,Toronto,ON,Canada
+36,34,2025-09-06T01:09:31,Shipped,Overnight,2.65,2568.65,USD,Vancouver,BC,Canada
+37,128,2025-06-02T12:49:49,Shipped,Expedited,12.43,2840.81,USD,Toronto,ON,Canada
+38,94,2024-12-02T04:56:12,Shipped,Overnight,14.05,3883.96,USD,Phoenix,AZ,USA
+39,86,2025-09-22T20:45:07,Shipped,Expedited,3.72,1942.86,EUR,New York,NY,USA
+40,122,2025-09-27T10:34:38,Processing,Expedited,16.85,2680.86,CAD,Los Angeles,CA,USA
+41,81,2025-04-26T06:33:45,Processing,Overnight,5.1,2593.37,EUR,Manchester,ENG,UK
+42,64,2025-03-02T23:46:31,Delivered,Standard,23.54,821.42,USD,Vancouver,BC,Canada
+43,75,2024-11-30T23:20:07,Shipped,Overnight,1.98,1349.15,CAD,Vancouver,BC,Canada
+44,14,2024-12-23T13:09:35,Shipped,Overnight,11.81,556.81,USD,Manchester,ENG,UK
+45,74,2025-03-19T08:44:49,Processing,Standard,22.7,2555.74,USD,New York,NY,USA
+46,73,2025-05-10T02:05:15,Returned,Overnight,13.11,4384.75,USD,London,ENG,UK
+47,36,2025-05-19T01:26:31,Shipped,Standard,0.17,578.88,CAD,New York,NY,USA
+48,31,2025-05-14T09:02:34,Shipped,Expedited,17.15,1427.33,USD,Chicago,IL,USA
+49,123,2025-01-13T03:02:24,Shipped,Overnight,9.34,1737.0,EUR,Manchester,ENG,UK
+50,39,2025-01-17T12:50:40,Shipped,Overnight,11.05,2511.69,USD,Chicago,IL,USA
+51,17,2025-06-12T19:15:23,Returned,Standard,24.65,1362.61,CAD,Phoenix,AZ,USA
+52,98,2025-05-07T19:54:58,Delivered,Expedited,9.39,1464.22,EUR,Chicago,IL,USA
+53,77,2025-05-13T10:45:22,Delivered,Overnight,10.6,625.04,CAD,Manchester,ENG,UK
+54,53,2024-12-10T18:26:38,Processing,Standard,11.16,1182.64,USD,Manchester,ENG,UK
+55,148,2025-03-18T11:38:42,Delivered,Overnight,20.46,1732.43,USD,Vancouver,BC,Canada
+56,89,2025-07-22T11:23:15,Delivered,Overnight,7.97,1476.85,CAD,Chicago,IL,USA
+57,63,2025-02-21T15:58:44,Processing,Overnight,1.98,1465.82,CAD,Los Angeles,CA,USA
+58,49,2025-08-29T14:17:49,Processing,Expedited,22.86,1612.26,EUR,Manchester,ENG,UK
+59,132,2025-10-23T11:39:03,Shipped,Standard,20.07,1468.47,CAD,Los Angeles,CA,USA
+60,40,2025-01-29T19:53:13,Shipped,Expedited,14.24,4051.82,USD,Phoenix,AZ,USA
+61,9,2025-10-06T11:55:56,Delivered,Overnight,1.21,2909.91,USD,Toronto,ON,Canada
+62,142,2025-04-23T09:12:00,Processing,Overnight,18.05,2145.98,EUR,Berlin,BE,Germany
+63,69,2025-09-19T08:35:27,Shipped,Expedited,23.98,3648.85,CAD,Los Angeles,CA,USA
+64,55,2025-10-30T15:43:12,Delivered,Overnight,11.89,1247.41,USD,Berlin,BE,Germany
+65,81,2024-11-20T17:11:28,Returned,Overnight,3.6,546.08,CAD,Manchester,ENG,UK
+66,36,2025-09-17T15:13:24,Returned,Overnight,1.96,532.32,USD,New York,NY,USA
+67,8,2025-07-18T21:42:05,Processing,Expedited,12.27,3544.93,USD,New York,NY,USA
+68,70,2024-12-24T08:06:47,Processing,Standard,10.77,5077.98,EUR,Manchester,ENG,UK
+69,38,2024-12-09T04:56:23,Processing,Expedited,10.53,1548.51,CAD,Toronto,ON,Canada
+70,28,2025-01-06T06:06:04,Shipped,Expedited,8.31,1772.53,EUR,Chicago,IL,USA
+71,84,2025-04-09T16:20:12,Processing,Expedited,9.13,635.33,EUR,Houston,TX,USA
+72,75,2025-10-03T11:21:18,Delivered,Expedited,16.82,2540.41,USD,Vancouver,BC,Canada
+73,10,2025-09-17T17:18:01,Returned,Overnight,22.39,4942.04,EUR,Toronto,ON,Canada
+74,96,2025-04-15T12:52:54,Shipped,Overnight,14.71,1993.74,EUR,Manchester,ENG,UK
+75,88,2025-05-10T11:15:17,Delivered,Overnight,12.07,1070.55,CAD,Toronto,ON,Canada
+76,6,2025-10-10T10:10:42,Shipped,Standard,16.93,1352.99,USD,Manchester,ENG,UK
+77,111,2025-04-17T06:20:32,Processing,Overnight,22.08,1652.43,CAD,Houston,TX,USA
+78,91,2025-10-09T00:02:39,Shipped,Standard,20.34,3622.62,USD,Berlin,BE,Germany
+79,48,2025-03-16T19:20:43,Delivered,Overnight,1.34,937.52,USD,Chicago,IL,USA
+80,126,2025-04-25T01:12:13,Delivered,Expedited,12.22,4059.23,USD,Phoenix,AZ,USA
+81,56,2025-04-28T17:58:34,Processing,Overnight,18.78,119.19,USD,New York,NY,USA
+82,54,2025-09-25T11:32:39,Delivered,Overnight,8.77,3969.7,EUR,Houston,TX,USA
+83,106,2025-11-06T10:47:32,Processing,Expedited,21.68,1874.61,USD,Vancouver,BC,Canada
+84,116,2024-12-13T23:06:35,Delivered,Standard,10.07,2704.82,USD,Houston,TX,USA
+85,55,2025-05-25T18:19:29,Processing,Expedited,8.44,1059.5,EUR,Berlin,BE,Germany
+86,113,2025-05-10T22:18:16,Processing,Expedited,5.06,1786.22,USD,Chicago,IL,USA
+87,24,2025-08-14T22:11:18,Processing,Standard,11.92,4202.04,USD,New York,NY,USA
+88,136,2025-06-21T09:30:06,Processing,Overnight,4.1,1390.2,USD,Vancouver,BC,Canada
+89,99,2025-03-31T03:47:48,Returned,Expedited,19.78,1841.25,USD,Los Angeles,CA,USA
+90,127,2025-04-13T11:57:41,Processing,Expedited,15.95,4445.2,USD,Vancouver,BC,Canada
+91,107,2025-04-28T03:15:16,Delivered,Standard,16.01,1352.39,EUR,Chicago,IL,USA
+92,45,2024-12-31T00:32:12,Processing,Standard,17.54,4276.03,USD,Toronto,ON,Canada
+93,117,2025-06-01T00:04:45,Shipped,Expedited,21.48,1506.31,USD,Los Angeles,CA,USA
+94,121,2025-04-04T23:45:14,Shipped,Standard,4.47,2399.83,USD,Houston,TX,USA
+95,18,2025-10-21T05:23:52,Shipped,Expedited,19.34,2180.52,USD,Los Angeles,CA,USA
+96,63,2025-01-12T02:37:39,Processing,Expedited,0.6,1812.77,EUR,Los Angeles,CA,USA
+97,37,2025-08-18T00:19:44,Processing,Standard,23.03,1835.01,EUR,Manchester,ENG,UK
+98,81,2025-11-09T06:35:01,Delivered,Overnight,20.8,1931.68,USD,Manchester,ENG,UK
+99,92,2025-09-09T19:18:22,Processing,Expedited,11.58,1355.16,USD,Houston,TX,USA
+100,38,2024-12-20T01:24:47,Delivered,Expedited,9.91,1263.1,USD,Toronto,ON,Canada
+101,51,2025-09-30T12:26:23,Shipped,Overnight,15.76,4300.24,USD,Manchester,ENG,UK
+102,98,2025-08-06T23:15:11,Shipped,Expedited,5.37,395.03,USD,Chicago,IL,USA
+103,72,2025-04-12T09:12:30,Processing,Standard,16.07,736.38,EUR,Houston,TX,USA
+104,70,2025-01-23T11:15:09,Processing,Overnight,5.48,1844.96,USD,Manchester,ENG,UK
+105,64,2025-07-27T17:40:02,Processing,Overnight,20.41,1508.53,USD,Vancouver,BC,Canada
+106,91,2025-06-23T02:08:29,Delivered,Overnight,23.71,3769.7,CAD,Berlin,BE,Germany
+107,135,2025-10-14T21:16:05,Shipped,Standard,9.34,3070.49,CAD,Phoenix,AZ,USA
+108,47,2025-07-06T13:54:59,Shipped,Overnight,5.52,1101.68,EUR,London,ENG,UK
+109,82,2025-01-18T20:04:16,Delivered,Standard,20.54,2079.84,USD,Manchester,ENG,UK
+110,123,2025-09-16T22:44:36,Delivered,Overnight,18.96,1416.97,USD,Manchester,ENG,UK
+111,97,2025-01-16T02:59:08,Delivered,Overnight,23.55,3291.45,USD,Manchester,ENG,UK
+112,105,2025-08-12T09:35:29,Delivered,Overnight,13.5,2459.42,USD,Chicago,IL,USA
+113,25,2024-11-24T15:07:16,Processing,Overnight,7.3,2648.41,USD,Toronto,ON,Canada
+114,68,2025-02-10T11:58:41,Delivered,Overnight,1.54,1392.79,USD,Chicago,IL,USA
+115,16,2025-10-07T04:02:41,Shipped,Overnight,10.47,2207.64,EUR,Los Angeles,CA,USA
+116,21,2025-08-06T22:26:17,Shipped,Overnight,3.7,814.82,EUR,Los Angeles,CA,USA
+117,107,2025-01-11T18:00:53,Processing,Overnight,14.57,172.58,USD,Chicago,IL,USA
+118,99,2025-07-26T22:18:38,Shipped,Overnight,11.83,908.19,USD,Los Angeles,CA,USA
+119,80,2025-03-03T12:16:02,Delivered,Overnight,17.12,1531.14,USD,New York,NY,USA
+120,114,2025-02-04T17:32:58,Delivered,Expedited,18.52,1463.38,EUR,Chicago,IL,USA
+121,9,2025-05-10T21:39:25,Processing,Expedited,17.62,2778.83,USD,Toronto,ON,Canada
+122,42,2025-10-05T22:44:46,Delivered,Overnight,20.77,2142.82,USD,Manchester,ENG,UK
+123,122,2025-11-03T15:11:12,Processing,Standard,15.03,2237.47,USD,Los Angeles,CA,USA
+124,120,2025-03-11T23:26:36,Delivered,Overnight,9.93,708.84,USD,Houston,TX,USA
+125,28,2025-05-20T17:22:29,Processing,Expedited,16.01,2975.76,USD,Chicago,IL,USA
+126,76,2025-02-23T09:16:31,Delivered,Expedited,9.71,2827.92,USD,London,ENG,UK
+127,91,2025-02-09T08:48:51,Delivered,Expedited,10.51,1580.97,USD,Berlin,BE,Germany
+128,136,2025-03-10T12:07:27,Shipped,Standard,3.43,2453.51,USD,Vancouver,BC,Canada
+129,54,2025-09-06T06:04:58,Delivered,Overnight,19.11,705.11,CAD,Houston,TX,USA
+130,99,2024-11-16T10:46:00,Processing,Standard,18.27,1196.36,USD,Los Angeles,CA,USA
+131,17,2025-09-30T14:01:41,Processing,Expedited,11.4,3122.96,EUR,Phoenix,AZ,USA
+132,13,2025-07-03T07:01:14,Returned,Overnight,2.7,30.01,USD,London,ENG,UK
+133,40,2025-02-02T10:35:55,Delivered,Overnight,0.23,1004.3,CAD,Phoenix,AZ,USA
+134,131,2025-08-20T18:38:02,Delivered,Expedited,2.85,3043.52,USD,New York,NY,USA
+135,147,2025-08-01T10:59:00,Shipped,Standard,19.49,186.71,USD,Berlin,BE,Germany
+136,119,2024-12-04T02:01:42,Processing,Standard,21.85,751.0,USD,London,ENG,UK
+137,96,2025-09-27T03:15:53,Shipped,Standard,10.02,478.84,CAD,Manchester,ENG,UK
+138,47,2025-07-10T01:11:31,Shipped,Expedited,15.28,2925.83,USD,London,ENG,UK
+139,99,2025-01-11T08:48:25,Delivered,Overnight,22.3,941.62,EUR,Los Angeles,CA,USA
+140,20,2025-09-02T11:04:56,Shipped,Standard,8.27,430.01,USD,Houston,TX,USA
+141,21,2025-05-11T22:19:08,Shipped,Overnight,11.2,726.76,CAD,Los Angeles,CA,USA
+142,88,2025-04-04T17:50:40,Delivered,Standard,21.11,1618.43,USD,Toronto,ON,Canada
+143,51,2025-01-26T11:16:42,Processing,Expedited,5.39,1255.93,USD,Manchester,ENG,UK
+144,136,2025-08-27T13:15:30,Processing,Expedited,20.97,2133.28,CAD,Vancouver,BC,Canada
+145,36,2025-04-23T22:18:49,Delivered,Overnight,12.81,1147.22,EUR,New York,NY,USA
+146,144,2025-05-20T04:37:09,Delivered,Overnight,17.75,1742.47,EUR,Houston,TX,USA
+147,38,2025-10-06T14:51:10,Processing,Expedited,5.1,879.02,EUR,Toronto,ON,Canada
+148,131,2025-09-15T05:31:11,Delivered,Overnight,7.19,3884.42,USD,New York,NY,USA
+149,46,2025-08-06T18:05:20,Processing,Standard,18.38,1549.66,USD,Houston,TX,USA
+150,147,2025-06-16T07:06:42,Shipped,Overnight,7.95,1619.21,USD,Berlin,BE,Germany
+151,85,2025-04-03T18:07:36,Shipped,Overnight,13.26,67.71,EUR,Berlin,BE,Germany
+152,83,2025-04-11T17:53:51,Delivered,Standard,9.65,2638.33,EUR,Los Angeles,CA,USA
+153,138,2025-06-09T17:05:08,Processing,Standard,5.27,1098.17,USD,New York,NY,USA
+154,105,2025-04-14T07:58:23,Shipped,Expedited,10.83,2070.19,USD,Chicago,IL,USA
+155,113,2025-04-11T18:16:45,Shipped,Overnight,0.77,4986.86,USD,Chicago,IL,USA
+156,89,2025-02-04T20:46:42,Shipped,Overnight,21.29,700.44,USD,Chicago,IL,USA
+157,19,2025-03-07T12:19:35,Delivered,Expedited,2.46,2560.57,EUR,Toronto,ON,Canada
+158,110,2025-01-19T03:04:53,Processing,Standard,19.64,4324.15,CAD,New York,NY,USA
+159,36,2025-10-26T18:44:15,Delivered,Expedited,18.34,389.27,USD,New York,NY,USA
+160,10,2025-06-16T20:28:33,Processing,Overnight,11.8,1263.59,USD,Toronto,ON,Canada
+161,36,2025-05-06T22:19:23,Processing,Overnight,23.72,3581.45,USD,New York,NY,USA
+162,149,2025-06-14T00:57:27,Delivered,Expedited,16.34,4866.12,USD,Chicago,IL,USA
+163,39,2025-01-26T05:20:03,Processing,Overnight,17.93,2097.3,USD,Chicago,IL,USA
+164,63,2024-12-01T09:22:53,Processing,Overnight,4.03,635.83,EUR,Los Angeles,CA,USA
+165,73,2024-12-17T22:28:52,Processing,Overnight,24.82,2010.3,CAD,London,ENG,UK
+166,117,2025-07-04T07:20:28,Delivered,Standard,9.46,547.72,USD,Los Angeles,CA,USA
+167,25,2025-01-22T12:56:30,Shipped,Overnight,15.0,5326.62,EUR,Toronto,ON,Canada
+168,35,2025-02-21T11:31:37,Shipped,Standard,22.75,2200.62,USD,Manchester,ENG,UK
+169,93,2024-12-26T00:40:29,Processing,Overnight,14.63,4346.86,USD,Toronto,ON,Canada
+170,42,2024-12-23T13:54:42,Processing,Expedited,19.65,1635.51,EUR,Manchester,ENG,UK
+171,45,2025-07-21T07:11:41,Shipped,Standard,5.04,2887.12,EUR,Toronto,ON,Canada
+172,102,2025-04-21T02:19:26,Delivered,Overnight,0.38,871.07,USD,Phoenix,AZ,USA
+173,71,2025-02-10T12:28:27,Delivered,Standard,11.37,3474.31,CAD,Manchester,ENG,UK
+174,8,2025-05-20T19:32:05,Processing,Standard,9.57,383.65,USD,New York,NY,USA
+175,103,2025-08-03T06:34:00,Delivered,Expedited,1.9,1853.03,USD,Vancouver,BC,Canada
+176,28,2024-12-31T04:35:44,Delivered,Overnight,23.89,5936.79,CAD,Chicago,IL,USA
+177,9,2025-05-28T18:39:20,Shipped,Overnight,19.4,316.28,CAD,Toronto,ON,Canada
+178,98,2025-06-28T06:38:10,Processing,Expedited,15.32,1264.23,USD,Chicago,IL,USA
+179,96,2025-04-05T10:01:14,Delivered,Expedited,11.27,1273.73,EUR,Manchester,ENG,UK
+180,39,2025-05-17T07:48:20,Delivered,Standard,10.54,4480.98,USD,Chicago,IL,USA
+181,144,2025-06-19T03:26:40,Returned,Expedited,8.6,891.74,CAD,Houston,TX,USA
+182,84,2025-08-03T01:51:33,Delivered,Overnight,11.17,3732.19,USD,Houston,TX,USA
+183,75,2025-08-17T12:58:02,Processing,Overnight,9.89,2065.22,CAD,Vancouver,BC,Canada
+184,27,2024-12-21T17:52:20,Processing,Expedited,13.71,3261.61,USD,London,ENG,UK
+185,84,2025-10-16T06:33:30,Shipped,Overnight,23.37,2956.19,EUR,Houston,TX,USA
+186,106,2025-02-23T12:49:27,Processing,Standard,0.0,762.57,USD,Vancouver,BC,Canada
+187,106,2025-10-23T05:35:37,Delivered,Expedited,6.25,2610.3,CAD,Vancouver,BC,Canada
+188,70,2025-08-13T16:07:30,Delivered,Standard,8.02,107.14,USD,Manchester,ENG,UK
+189,33,2025-08-19T09:21:23,Shipped,Standard,5.82,349.1,USD,Chicago,IL,USA
+190,119,2025-08-12T07:09:01,Delivered,Expedited,2.01,1613.93,USD,London,ENG,UK
+191,65,2025-09-28T00:34:33,Shipped,Standard,3.05,1358.66,USD,New York,NY,USA
+192,14,2025-10-16T01:07:12,Delivered,Standard,5.9,3903.09,CAD,Manchester,ENG,UK
+193,64,2025-01-14T21:06:12,Shipped,Overnight,15.47,509.29,USD,Vancouver,BC,Canada
+194,60,2025-03-17T15:28:25,Returned,Overnight,18.92,1150.1,CAD,Houston,TX,USA
+195,76,2025-06-13T09:53:43,Delivered,Standard,14.17,2134.23,EUR,London,ENG,UK
+196,1,2025-09-11T23:19:34,Delivered,Expedited,18.34,4432.15,USD,New York,NY,USA
+197,46,2025-10-19T20:47:24,Processing,Standard,12.13,965.77,USD,Houston,TX,USA
+198,94,2025-02-08T08:31:57,Delivered,Standard,0.33,1462.07,USD,Phoenix,AZ,USA
+199,56,2025-06-04T09:12:03,Processing,Overnight,5.78,1338.14,CAD,New York,NY,USA
+200,27,2025-01-18T10:01:21,Delivered,Overnight,10.04,1815.23,USD,London,ENG,UK
